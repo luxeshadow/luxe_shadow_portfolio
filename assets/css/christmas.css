@@ -67,11 +67,7 @@
   position: absolute;
   left: 100%;
   bottom: 65%;
-  padding: 5px 10px;
-  border-radius: 12px;
-  background: var(--surface);
   color: var(--text);
-  box-shadow: 0 2px 10px #14223c20;
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
@@ -136,10 +132,10 @@ header .nav {
 
 @media (max-width: 680px) {
   .christmas-snowman {
-    width: 42px;
-    height: 52px;
-    left: 5px;
-    bottom: 5px;
+    width: 90px;
+    height: 110px;
+    left: 8px;
+    bottom: 12px;
   }
   .christmas-hat {
     width: 37px;
