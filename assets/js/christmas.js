@@ -22,15 +22,15 @@
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -15 155 155" aria-hidden="true">
     <!-- Partie inférieure -->
     <circle cx="50" cy="94"
-    r="25" fill="#d8e6f5"/>
+    r="25" fill="white"/>
     <!-- Corps -->
     <g class="middle">
     <circle cx="50" cy="65"
     r="21" fill="#edf4ff"/>
-    <path d="M32 63L9 45M68 63L91 45"
-    stroke="#9d7956"
-    stroke-width="4"
-    stroke-linecap="round"/>
+    <path class="snowman-arm snowman-arm-left" d="M32 63L9 45"
+      stroke="#9d7956" stroke-width="4" stroke-linecap="round"/>
+    <path class="snowman-arm snowman-arm-right" d="M68 63L91 45"
+      stroke="#9d7956" stroke-width="4" stroke-linecap="round"/>
     <circle cx="50" cy="64" r="3" fill="#30394a"/>
     <circle cx="50" cy="77" r="3" fill="#30394a"/>
     <!-- Écharpe -->
